@@ -1,0 +1,9 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "underlyingUSDC": "0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238",
+  "confidentialUSDC": "0x774A8C40eD6a171a68d913fd710F55414086dda8",
+  "confidentialPayroll": "0x1E8CdB3aa6721BB4E0543e03870E00C3E6E340cE",
+  "payrollDeployBlock": 10452096,
+  "deployedAt": "2026-03-15T15:03:01.222Z"
+}

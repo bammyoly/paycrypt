@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables — never commit these
+.env
+**/.env
+
+# Build output
+dist/
+build/
+frontend/dist/
+
+# Hardhat artifacts
+contracts/artifacts/
+contracts/cache/
+
+# SQLite database
+backend/payroll.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vite cache
+frontend/.vite/
